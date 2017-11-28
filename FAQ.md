@@ -9,3 +9,5 @@ Example:
       <logger name="*" minlevel="Debug" writeTo="logfile" />
     </rules>
 ```
+# Logging
+If the program closes with the Windows Error Reporting then the error gets written to the Windows Event Log. You can access it by executing ´eventvwr´ on your PC. Then under ´Windows Logs -> Application´ should be two entries (With Source ´Application Error´ and ´.NET Runtime´) these contains the infos about the crash.
