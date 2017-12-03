@@ -5,10 +5,6 @@ The new Plugin class which implements one or many Interface must be public and p
 
 ## [Columnizer](https://github.com/zarunbal/LogExpert/wiki/Columnizer)
 
-## Configurable
-
-## Special
-
 # Keyword
 
 # Context Menu
