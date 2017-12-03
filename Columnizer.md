@@ -3,6 +3,7 @@
 **Constraints**:
 - The class must end with ``Columnizer`` 
 
+For some insights in the return Interfaces [see](https://github.com/zarunbal/LogExpert/wiki/About-the-different-Line-interfaces)
 
 # Normal
 This splits a single line into the defined columns. The columns are displayed in the Grid.
