@@ -48,3 +48,72 @@ This is called if a user changed a value in a column (edit mode in the LogView).
 Only needed if TimeShift is supported by columnizer. You can throw a NotImplemented if not supported.
 
 Sets an offset for displaying values. This value has to be stored and added to the timestamp column returned by SplitLine()
+
+# Example
+
+``` C#
+class ExampleColumnizer : ILogLineColumnizer
+    {
+        public string GetName()
+        {
+            return "Example Columnizer"; //Some great name so everyone knows from just that whats on
+        }
+
+        public string GetDescription()
+        {
+            return "Just a Example columnizer which adds to every line a [Example]"; //Some text what describes your columnizer
+        }
+
+        public int GetColumnCount()
+        {
+            return 1; //We just return a static value or you could e.g. use the configure interface to define the count
+        }
+
+        public string[] GetColumnNames()
+        {
+            return new string[] {"Example column"};
+        }
+
+        public IColumnizedLogLine SplitLine(ILogLineColumnizerCallback callback, ILogLine line)
+        {
+            ColumnizedLogLine columnizedLogLine = new ColumnizedLogLine();
+            columnizedLogLine.LogLine = line; // Add the reference to the LogLine 
+            columnizedLogLine.ColumnValues = new IColumn[]
+            {
+                new Column
+                {
+                    FullValue = string.Format("[Example] {0}", line.FullLine) , //Here you could call some method or do some other work
+                    Parent = columnizedLogLine //Just add the reference to the columnizedLogLine
+                }
+            };
+
+
+            return columnizedLogLine;
+        }
+
+        public bool IsTimeshiftImplemented()
+        {
+            return false; //This is an example and we don't support timeshift
+        }
+
+        public void SetTimeOffset(int msecOffset)
+        {
+            throw new NotImplementedException(); //Nothing to do here
+        }
+
+        public int GetTimeOffset()
+        {
+            throw new NotImplementedException();  //Nothing to do here
+        }
+
+        public DateTime GetTimestamp(ILogLineColumnizerCallback callback, ILogLine line)
+        {
+            throw new NotImplementedException(); //Nothing to do here
+        }
+
+        public void PushValue(ILogLineColumnizerCallback callback, int column, string value, string oldValue)
+        {
+ //Nothing to do here
+        }
+    }
+```
