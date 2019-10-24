@@ -15,6 +15,7 @@ Configure a "highlighting" that has a trigger.
 
 ![grafik](https://user-images.githubusercontent.com/1749893/39783152-741144e4-5314-11e8-9422-c95d954abd10.png)
 
+
 ProcessLauncher parameters
 > powershell.exe -ExecutionPolicy ByPass -File c:\folder1\email\MyScript.ps1
 
@@ -45,3 +46,8 @@ Example powershell script to send mail
 > 
  
 [From issue 60](https://github.com/zarunbal/LogExpert/issues/60)
+
+# Monolog Regex for RegexColumnizer
+```\[(?<date>\d{4}-\d{2}-\d{2})\s(?<time>\d{2}:\d{2}:\d{2})\]\s(?<channel>.*)\.(?<severity>.*):\s(.*)\s\[(?<message>.*)\]\s\[(?<context>.*)\]```
+
+[From issue 125](https://github.com/zarunbal/LogExpert/issues/125)
