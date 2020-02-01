@@ -5,6 +5,8 @@
 
 For some insights in the return Interfaces [see](https://github.com/zarunbal/LogExpert/wiki/About-the-different-Line-interfaces)
 
+Also some informations [#13](https://github.com/zarunbal/LogExpert/issues/13)
+
 # Normal
 This splits a single line into the defined columns. The columns are displayed in the Grid.
 
