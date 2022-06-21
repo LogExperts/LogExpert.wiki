@@ -10,6 +10,7 @@
 * BACKSPACE: Reduce Row height at current selected line
 * SHIFT + CTRL + T: Filter to new tab, current filter will be displayed in a new tab
 * F3: Find next item for given search parameter, if no search parameter given, nothing is going to happen
+* F4: Opens / closes filter dialog
 * ESC: Stops current active search, removes all search highlight entries
 
 
