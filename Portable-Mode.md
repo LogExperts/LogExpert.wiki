@@ -5,7 +5,7 @@ To activate this mode open "Options => Settings => Peristence" and mark the chec
 
 Certain behaviors change in this mode:
 * every configuration is saved in a subfolder "portable" in the application startup folder
-  * logexpert settings will be saved as portableMode.json (normal settings are saved as settings.json)
+  * logexpert settings will be saved as portableMode.json (normally settings are saved as settings.json)
   * plugin and columnizer settings are still saved in there respective format defined by the plugin or columnizer
 * persistence files (log session files for every open logfile) are saved in a subfolder "sessionfiles" in the application startup folder
 
