@@ -1,5 +1,3 @@
-# Time sync
-
 Ever needed to scroll through 2 or more logfiles side by side just to keep the timestamp positions in sync? LogExpert can do this for you. All you need is a Columnizer that supports timestamp parsing and logfiles with proper timestamps (every good logfile should have timestamps). Now you can keep 2 or more file tabs in sync, if you want to.
 
 "In sync" means: As soon as you change the current line in one of the synced files, all other files will re-locate its current position to the same timestamp. This works in all directions. There's no kind of master or slave. If you scroll in one file, all synced files will follow.
