@@ -10,7 +10,7 @@
 * * * [Filter save and restore](https://github.com/LogExperts/LogExpert/wiki/Filter-save-and-restore)
 * * Columnizers
 * * * [Columnizers](https://github.com/LogExperts/LogExpert/wiki/Columnizers)
-* * * [Custom columnizers]()
+* * * [Custom columnizers](https://github.com/LogExperts/LogExpert/wiki/Custom-columnizers)
 * * * [Timeshift]()
 * * * [Time spread view]()
 * * * [Time sync]()
