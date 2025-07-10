@@ -2,7 +2,6 @@ By clicking the 'Show advanced' button you will see more interesting features of
 
 ![filter_pro](https://github.com/user-attachments/assets/d50e2d83-1330-4732-8d66-015ec586a4ba)
 
-
 By clicking the 'Hide advanced' button you can close the Pro-Panel. Even if closed, the advanced options are active of course. There's a small red indicator on the button if you have set any of the advanced options but the panel is closed:
 
 ![advanced_button_indicator](https://github.com/user-attachments/assets/3b961ac5-2e65-4690-ac13-7df7e174e100)
