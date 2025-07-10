@@ -1,6 +1,3 @@
-
-# External tools
-
 You can configure 3 external tools which can be launched from LogExpert. LogExpert can add some command line arguments (file name, line number etc.). The output of a tool (stdout) can be piped to a new tab window in LogExpert.
 
 ## Setting up the tools
