@@ -12,7 +12,7 @@
 * * * [Columnizers](https://github.com/LogExperts/LogExpert/wiki/Columnizers)
 * * * [Custom columnizers](https://github.com/LogExperts/LogExpert/wiki/Custom-columnizers)
 * * * [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift)
-* * * [Time spread view]()
+* * * [Time spread view](https://github.com/LogExperts/LogExpert/wiki/Time-spread-view)
 * * * [Time sync]()
 * * [Multifile]()
 * * [Bookmarks]()
