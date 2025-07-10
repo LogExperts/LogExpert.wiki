@@ -1,5 +1,3 @@
-# Highlighting
-
 You can set up a list of keywords that will mark lines in the log file in different colors. Every time a keyword is found, the whole line will be colored as configured in the Highlight settings.
 
 Choose "Hilighting and triggers" from the Options menu to see the following dialog:
