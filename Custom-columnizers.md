@@ -2,7 +2,7 @@
 
 You can create your own columnizers and use them with LogExpert.
 
-Have a look at [www.log-expert.de/sdk.html](http://www.log-expert.de/sdk.html). There you can find instructions on how to build your own columnizers and some example code.
+Have a look at [SDK](SKD Link TODO). There you can find instructions on how to build your own columnizers and some example code.
 
 Short summary:
 1. You have to provide a DLL written in some .NET language. 
