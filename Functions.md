@@ -21,6 +21,7 @@ If the 'Follow tail' checkbox is checked, LogExpert will always show the new con
 An activity level meter will show you how frequent the logfile is changed. 
 
 The small LED on the right of the activity meter is the 'dirty LED'. This LED lits up when a log file content has changed and the tab window of the log file is not the active tab. It also lits up on the active tab if the log file content has changed and the Follow tail mode is switched off.
+
 ![led](https://github.com/user-attachments/assets/9a8f97f9-fb1c-4f4a-9f84-13dfabe5afbe)
 
 
