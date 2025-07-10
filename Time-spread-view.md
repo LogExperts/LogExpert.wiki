@@ -1,5 +1,3 @@
-# Time spread view
-
 The time spread view can give you a fast overview about your logfile when you're interested in the timestamps of the log entries. You can see where the most "activity" can be found in the log. "Activity" means: "How many lines can be found in a specific time span?".
 
 Time spread view works only when a [Columnizer](https://github.com/LogExperts/LogExpert/wiki/Columnizers) with [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift) support is selected.
@@ -7,7 +5,6 @@ Time spread view works only when a [Columnizer](https://github.com/LogExperts/Lo
 Have a look at this screenshot. On the right you can see some markers (small ines). Positions with lines means that there is more activity in the log.
 
 ![TimeSpreadView_1](https://github.com/user-attachments/assets/2cc12ba5-bfa6-47f5-b476-7d983561aee8)
-
 
 There are 2 different display modes which you can select in the settings. Choose the one you like best.
 
