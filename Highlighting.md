@@ -28,14 +28,7 @@ There are also 4 "actions" that can be triggered by keywords:
 |Actions|Description|
 |---|---|
 |Don't lit dirty LED|Lines containing the keyword will not lit the LED that indicates a "dirty" log file state. Useful for "unimportant" periodical log messages (connection pools, timing messages etc.)|
-|Set bookmark|A bookmark will automatically be set on the line containing the keyword. You can enter a comment for this bookmark. In the bookmark comment you can use the following variables:
-* %L = line number
-* %P =directory  path to file
-* %N = file name
-* %F = complete path incl. name
-* %E = file extension
-* %M = file name without extension
-* {<regex>} {<replace>}: Regex-Search/Replace operation will be done on the content of the current selected line.|
+|Set bookmark|A bookmark will automatically be set on the line containing the keyword. You can enter a comment for this bookmark. In the bookmark comment you can use the following variables: <ul><li>%L = line number</li><li>%P =directory  path to file</li><li>%N = file name</li><li>%F = complete path incl. name</li><li>%E = file extension</li><li>%M = file name without extension</li><li>`{<regex>} {<replace>}`: Regex-Search/Replace operation will be done on the content of the current selected line.</li></ul>|
 |Stop Follow Tail|Follow Tail" will be switched off as soon as the keyword is found on a line. This can be usefull to let LogExpert stop scrolling when something important is happening in the logfile.|
 |Plugin|Launch a plugin. You can use built-in plugins or write your own plugin using the SDK.|
 
