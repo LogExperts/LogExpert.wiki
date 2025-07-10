@@ -1,6 +1,3 @@
-
-# Filter
-
 The filter is a powerful feature of LogExpert. You should read the filter chapters to get all the ideas behind the filter feature. 
 
 ## Simple filtering
