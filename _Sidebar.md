@@ -6,7 +6,7 @@
 * * Filter
 * * * [Basic filter functions](https://github.com/LogExperts/LogExpert/wiki/Basic-filter-functions)
 * * * [Advanced filter hints](https://github.com/LogExperts/LogExpert/wiki/Advanced-Filter-functions)
-* * * [Useful filter hints]()
+* * * [Useful filter hints](https://github.com/LogExperts/LogExpert/wiki/Useful-filter-hints)
 * * * [Filter save and restore]()
 * * [Columnizers]
 * * * [Columnizers]()
