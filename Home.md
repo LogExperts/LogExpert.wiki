@@ -1,3 +1,7 @@
+
+![LogLover](https://github.com/user-attachments/assets/61ded41a-dded-4ad5-8789-f18c4b5cc569)
+
+
 # Overview
 LogExpert is a Windows tail program (a GUI replacement for the Unix tail command).
 
