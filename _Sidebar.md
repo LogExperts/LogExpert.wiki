@@ -14,7 +14,7 @@
 * * * [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift)
 * * * [Time spread view](https://github.com/LogExperts/LogExpert/wiki/Time-spread-view)
 * * * [Time sync](https://github.com/LogExperts/LogExpert/wiki/Time-sync)
-* * [Multifile]()
+* * [Multifile](https://github.com/LogExperts/LogExpert/wiki/MultiFile)
 * * [Bookmarks]()
 * * [Highlighting]()
 * * [External tools]()
