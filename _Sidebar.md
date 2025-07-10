@@ -19,7 +19,7 @@
 * * [Highlighting](https://github.com/LogExperts/LogExpert/wiki/Highlighting)
 * * [External tools](https://github.com/LogExperts/LogExpert/wiki/External-tools)
 * * [Context menu](https://github.com/LogExperts/LogExpert/wiki/Context-menu)
-* [Settings]()
+* [Settings](https://github.com/LogExperts/LogExpert/wiki/Settings)
 * [Persistence]()
 * [Sessions]()
 * [Eminus Plugin]()
