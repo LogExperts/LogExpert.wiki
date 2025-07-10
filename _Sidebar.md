@@ -22,6 +22,6 @@
 * [Settings](https://github.com/LogExperts/LogExpert/wiki/Settings)
 * [Persistence](https://github.com/LogExperts/LogExpert/wiki/Persistence)
 * [Sessions](https://github.com/LogExperts/LogExpert/wiki/Sessions)
-* [Eminus Plugin]()
+* [Eminus Plugin](https://github.com/LogExperts/LogExpert/wiki/'eminus'-context-menu-plugin)
 * [RegEx Reference]()
 * [Keyboard Shortcuts]()
