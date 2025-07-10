@@ -1,5 +1,3 @@
-# Columnizers
-
 A columnizer can split the logfile into well defined columns. So a columnizer must know the format of the logfile. Because there are many different logfile formats out there, LogExpert cannot handle all of them. But you can provide your own columnizer by writing a plugin.
 
 To select a columnizer for the current log file Choose "Columnizer" from the Options menu.
