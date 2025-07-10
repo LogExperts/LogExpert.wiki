@@ -1,9 +1,3 @@
-Overview of functions
-* File handling
-* Search and Navigation
-
-# File handling
-
 ## Loading files
 Files can be loaded in 3 different ways:
 * Passing the filenames as command line arguments when starting LogExpert 
