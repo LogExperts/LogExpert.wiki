@@ -24,4 +24,4 @@ This options will sync the position in the filter result list to the position of
 
 ### RegEx
 
-Use [regular expressions](https://github.com/LogExperts/LogExpert/wiki/RegEx.htm) in the search string.
+Use [regular expressions](https://github.com/LogExperts/LogExpert/wiki/Regular-expressions) in the search string.
