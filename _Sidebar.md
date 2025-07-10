@@ -2,7 +2,7 @@
 * * [Overview](https://github.com/LogExperts/LogExpert/wiki#overview)
 * [Functions](https://github.com/LogExperts/LogExpert/wiki/Functions)
 * * [File handling](https://github.com/LogExperts/LogExpert/wiki/Functions#file-handling)
-* * [Search and Navigation]
+* * [Search and Navigation](https://github.com/LogExperts/LogExpert/wiki/Search)
 * * [Filter]
 * * * [Basic filter functions]
 * * * [Advanced filter hints]
