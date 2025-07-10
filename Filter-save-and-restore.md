@@ -1,4 +1,4 @@
-# Save and restore filter settings
+## Save and restore filter settings
 
 On the right of the filter result list there's a small button which toggles a list. In this list you can save filter settings.
 
