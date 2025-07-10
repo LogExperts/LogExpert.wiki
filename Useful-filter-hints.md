@@ -1,5 +1,3 @@
-# Hints and tips for using the filter
-
 The filter function can be a very powerful feature if used in the right way. So be creative in using the filter for your daily work with logfiles! Here are some hints and use cases you might be interested in.
 
 ## Use a filter on filter tabs
