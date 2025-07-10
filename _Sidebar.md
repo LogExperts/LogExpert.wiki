@@ -16,7 +16,7 @@
 * * * [Time sync](https://github.com/LogExperts/LogExpert/wiki/Time-sync)
 * * [Multifile](https://github.com/LogExperts/LogExpert/wiki/MultiFile)
 * * [Bookmarks](https://github.com/LogExperts/LogExpert/wiki/Bookmarks)
-* * [Highlighting]()
+* * [Highlighting](https://github.com/LogExperts/LogExpert/wiki/Highlighting)
 * * [External tools]()
 * * [Context menu]()
 * [Settings]()
