@@ -8,7 +8,7 @@ LogExpert loads the complete file because it has to count the number of lines. I
 
 ## Watching files
 
-Every open file is watched for size modifications (the file is polled in 250 ms interval). As soon as the file size grows up, the new lines will be read. If the file size decreases (e.g. if the file is created anew), LogExpert starts to load the complete file again. If you use the MultiFile feature, this behaviour is slightly different. See [MultiFile](https://github.com/LogExperts/LogExpert/wiki/Functions/MultiFile.htm) chapter for more informations.
+Every open file is watched for size modifications (the file is polled in 250 ms interval). As soon as the file size grows up, the new lines will be read. If the file size decreases (e.g. if the file is created anew), LogExpert starts to load the complete file again. If you use the MultiFile feature, this behaviour is slightly different. See [MultiFile](https://github.com/LogExperts/LogExpert/wiki/MultiFile) chapter for more informations.
 
 If the 'Follow tail' checkbox is checked, LogExpert will always show the new content by scrolling to the end of the logfile.
 
@@ -21,9 +21,9 @@ The small LED on the right of the activity meter is the 'dirty LED'. This LED li
 
 ## Follow tail state
 
-In the [settings](https://github.com/LogExperts/LogExpert/wiki/Functions/Settings.htm) there's an option on the first page ("View settings) called "Show tail state on tabs". If this option is enabled, there's an additional LED on every tab. This LED lits up when Follow tail is active. The color can be choosen in the settings.
+In the [settings](https://github.com/LogExperts/LogExpert/wiki/Settings) there's an option on the first page ("View settings) called "Show tail state on tabs". If this option is enabled, there's an additional LED on every tab. This LED lits up when Follow tail is active. The color can be choosen in the settings.
 
-If Follow tail is switched off by a keyword trigger ([Highlighting and triggers](https://github.com/LogExperts/LogExpert/wiki/Functions/Highlighting.htm)), the LED lits yellow.
+If Follow tail is switched off by a keyword trigger ([Highlighting and triggers](https://github.com/LogExperts/LogExpert/wiki/Highlighting)), the LED lits yellow.
 ![FollowTail_Indicator](https://github.com/user-attachments/assets/e96a5012-37da-435c-af30-fdc9283ff987)
 
 ## If a file is missed
@@ -38,4 +38,4 @@ You can always press the F5 key to reload a file manually.
 
 ## Renaming tabs
 
-Double click a tab to rename it. Tab names will be saved in the [persistence](https://github.com/LogExperts/LogExpert/wiki/Functions/IDH_Topic180.htm) files.
+Double click a tab to rename it. Tab names will be saved in the [persistence](https://github.com/LogExperts/LogExpert/wiki/Persistence) files.
