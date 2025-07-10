@@ -8,8 +8,8 @@
 * * * [Advanced filter hints](https://github.com/LogExperts/LogExpert/wiki/Advanced-Filter-functions)
 * * * [Useful filter hints](https://github.com/LogExperts/LogExpert/wiki/Useful-filter-hints)
 * * * [Filter save and restore](https://github.com/LogExperts/LogExpert/wiki/Filter-save-and-restore)
-* * [Columnizers]
-* * * [Columnizers]()
+* * Columnizers
+* * * [Columnizers](https://github.com/LogExperts/LogExpert/wiki/Columnizers)
 * * * [Custom columnizers]()
 * * * [Timeshift]()
 * * * [Time spread view]()
