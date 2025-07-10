@@ -125,6 +125,10 @@ Here you can choose if LogExpert saved [persistence](https://github.com/LogExper
 
 A persistence files has the file extension .lxp. If you Choose "Same directory as log file" the persistence file will have the same name as your log file (with added .lxp). If you choose one of the other options, the persistence file name is built from the absolute pathname of your log file (with added .lxp).
 
+### Portable Mode
+
+If checked, all data is saved in the folder of the executable, for more information read [Portable Mode Wiki Page](https://github.com/LogExperts/LogExpert/wiki/Portable-Mode)
+
 Memory / CPU
 
 ![Memory / CPU](https://github.com/user-attachments/assets/5e1387cd-2104-45a2-a747-ee69b422a5cf)
