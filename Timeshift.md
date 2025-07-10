@@ -40,4 +40,4 @@ If you select 2 lines in the log file display, the time difference between the 2
 
 ## Time spread view
 
-Time spread view can give you an fast overview about the timestamps in your logfile. See [Time spread view](https://github.com/LogExperts/LogExpert/wiki/TimeSpread.htm) for more information.
+Time spread view can give you an fast overview about the timestamps in your logfile. See [Time spread view](https://github.com/LogExperts/LogExpert/wiki/Time-spread-view) for more information.
