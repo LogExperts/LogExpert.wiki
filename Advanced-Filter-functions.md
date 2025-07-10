@@ -48,7 +48,7 @@ Note that the invert match operates before the Spread settings. The order is:
 
 ## Column restrict
 
-If checked, the filter will search only in the columns you enabled in the Columns dialog (click on the "Columns" button to open the Columns dialog). The columns are provided by the currently selected [Columnizer](https://github.com/LogExperts/LogExpert/wiki/Columnizers.htm). So be sure you have selected the right one. If more than one column is checked, the filter uses a kind of OR logic: A line matches if one of the columns contains the search string.
+If checked, the filter will search only in the columns you enabled in the Columns dialog (click on the "Columns" button to open the Columns dialog). The columns are provided by the currently selected [Columnizer](https://github.com/LogExperts/LogExpert/wiki/Columnizers). So be sure you have selected the right one. If more than one column is checked, the filter uses a kind of OR logic: A line matches if one of the columns contains the search string.
 
 
 ## Options in the Column dialog
