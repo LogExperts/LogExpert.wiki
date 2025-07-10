@@ -24,4 +24,4 @@
 * [Sessions](https://github.com/LogExperts/LogExpert/wiki/Sessions)
 * [Eminus Plugin](https://github.com/LogExperts/LogExpert/wiki/'eminus'-context-menu-plugin)
 * [RegEx Reference](https://github.com/LogExperts/LogExpert/wiki/Regular-expressions)
-* [Keyboard Shortcuts]()
+* [Keyboard Shortcuts](https://github.com/LogExperts/LogExpert/wiki/LogExpert-Keyboard-Shortcuts)
