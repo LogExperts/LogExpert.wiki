@@ -1,6 +1,6 @@
 * [Home](https://github.com/LogExperts/LogExpert/wiki)
 * * [Overview](https://github.com/LogExperts/LogExpert/wiki#overview)
-* [Functions](https://github.com/LogExperts/LogExpert/wiki/Functions)
+* Functions
 * * [File handling](https://github.com/LogExperts/LogExpert/wiki/Functions#file-handling)
 * * [Search and Navigation](https://github.com/LogExperts/LogExpert/wiki/Search)
 * * [Filter]
