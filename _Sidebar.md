@@ -20,7 +20,7 @@
 * * [External tools](https://github.com/LogExperts/LogExpert/wiki/External-tools)
 * * [Context menu](https://github.com/LogExperts/LogExpert/wiki/Context-menu)
 * [Settings](https://github.com/LogExperts/LogExpert/wiki/Settings)
-* [Persistence]()
+* [Persistence](https://github.com/LogExperts/LogExpert/wiki/Persistence)
 * [Sessions]()
 * [Eminus Plugin]()
 * [RegEx Reference]()
