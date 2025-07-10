@@ -17,7 +17,7 @@
 * * [Multifile](https://github.com/LogExperts/LogExpert/wiki/MultiFile)
 * * [Bookmarks](https://github.com/LogExperts/LogExpert/wiki/Bookmarks)
 * * [Highlighting](https://github.com/LogExperts/LogExpert/wiki/Highlighting)
-* * [External tools]()
+* * [External tools](https://github.com/LogExperts/LogExpert/wiki/External-tools)
 * * [Context menu]()
 * [Settings]()
 * [Persistence]()
