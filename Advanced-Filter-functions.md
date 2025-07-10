@@ -1,5 +1,3 @@
-# Advanced Filter functions
-
 By clicking the 'Show advanced' button you will see more interesting features of LogExpert's filter.
 
 ![filter_pro](https://github.com/user-attachments/assets/d50e2d83-1330-4732-8d66-015ec586a4ba)
