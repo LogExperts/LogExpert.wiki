@@ -7,7 +7,7 @@ On the right of the filter result list there's a small button which toggles a li
 
 With the "Save Filter" button you can add the current filter settings to the list. So can recall the filter when you need it later by double-clicking an entry.
 
-The state of the list (hidden/visible) is stored in the [persistence](https://github.com/LogExperts/LogExpert/wiki/IDH_Topic180.htm) settings of each log file.
+The state of the list (hidden/visible) is stored in the [persistence](https://github.com/LogExperts/LogExpert/wiki/Persistence) settings of each log file.
 
 ## Auto start
 
