@@ -18,7 +18,7 @@
 * * [Bookmarks](https://github.com/LogExperts/LogExpert/wiki/Bookmarks)
 * * [Highlighting](https://github.com/LogExperts/LogExpert/wiki/Highlighting)
 * * [External tools](https://github.com/LogExperts/LogExpert/wiki/External-tools)
-* * [Context menu]()
+* * [Context menu](https://github.com/LogExperts/LogExpert/wiki/Context-menu)
 * [Settings]()
 * [Persistence]()
 * [Sessions]()
