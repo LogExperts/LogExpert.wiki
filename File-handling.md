@@ -18,7 +18,6 @@ The small LED on the right of the activity meter is the 'dirty LED'. This LED li
 
 ![led](https://github.com/user-attachments/assets/9a8f97f9-fb1c-4f4a-9f84-13dfabe5afbe)
 
-
 ## Follow tail state
 
 In the [settings](https://github.com/LogExperts/LogExpert/wiki/Settings) there's an option on the first page ("View settings) called "Show tail state on tabs". If this option is enabled, there's an additional LED on every tab. This LED lits up when Follow tail is active. The color can be choosen in the settings.
