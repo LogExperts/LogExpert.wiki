@@ -14,11 +14,11 @@ The Config button is only enabled if the Columnizer provides an own configuratio
 
 ## Timeshift support
 
-A columnizer can optionally support timeshift. That means that the columnizer is capable of parsing the date/time values of a line in the logfile. The columnizer can add an offset to the displayed date/time value. Timeshift support is needed for the so called [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift.htm) feature and for navigating via date/time control.
+A columnizer can optionally support timeshift. That means that the columnizer is capable of parsing the date/time values of a line in the logfile. The columnizer can add an offset to the displayed date/time value. Timeshift support is needed for the so called [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift) feature and for navigating via date/time control.
 
 ## Built-in columnizers
 
-There are 4 built-in columnizers. 3 of them support [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift.htm). 
+There are 4 built-in columnizers. 3 of them support [Timeshift](https://github.com/LogExperts/LogExpert/wiki/Timeshift). 
 
 ## Timestamp columnizer
 
