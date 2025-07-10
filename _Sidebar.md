@@ -5,7 +5,7 @@
 * * [Search and Navigation](https://github.com/LogExperts/LogExpert/wiki/Search)
 * * Filter
 * * * [Basic filter functions](https://github.com/LogExperts/LogExpert/wiki/Basic-filter-functions)
-* * * [Advanced filter hints]()
+* * * [Advanced filter hints](https://github.com/LogExperts/LogExpert/wiki/Advanced-Filter-functions)
 * * * [Useful filter hints]()
 * * * [Filter save and restore]()
 * * [Columnizers]
