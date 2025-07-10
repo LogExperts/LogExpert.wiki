@@ -1,5 +1,3 @@
-# Settings
-
 Choose "Settings" from the Options menu to open the settings dialog. The Settings is divided into 5 pages.
 
 View settings
