@@ -1,5 +1,3 @@
-# MultiFile
-
 Most log file producing applications have a mechanism called "logfile rolling" or something like that. That means, if the logfile (e.g. logfile.txt) reaches a pre-defined file size, it will be renamed to logfile.txt.1 and a new logfile.txt will be created. If logfile.txt.1 already exists, it will be renamed to logfile.txt.2 and so on up to a pre-defined number of files. So you maybe have a history of logfiles with logfile.txt.9 (containing the oldest log entries), logfile.txt.8, logfile.txt.7 and so on up to to logfile.txt with the most recent log entries. The 9 ist only an example. It can be any number.
 
 LogExpert can handle all this logfiles like one single large logfile. You you don't have to worry about, in which logfile you have to search something. It's like working with a single file.
