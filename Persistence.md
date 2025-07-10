@@ -1,5 +1,3 @@
-# Persistence
-
 The new persistence feature added with LogExpert 1.2 allows you to restore the state of work with LogExpert. The following data is saved in/restored from the persistence file:
 
 * Bookmarks and bookmark comments
