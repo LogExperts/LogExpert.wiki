@@ -1,5 +1,3 @@
-# Context menu
-
 Some functions are only available via context menu (right mouse click in the log view).
 
 ![context_menu](https://github.com/user-attachments/assets/785638c1-43a1-4586-ae81-9a1d01b59c35)
@@ -56,7 +54,7 @@ If the current line is located inside a range defined by that range filter, this
 
 ## Additional entries from plugins
 
-There may be additional context menu entries added by plugins. Refer to the LogExpert SDK for informations how to create own context menu plugins. There's one pluginin shipped with LogExpert called [eminus](https://github.com/LogExperts/LogExpert/wiki/IDH_Topic200.htm).
+There may be additional context menu entries added by plugins. Refer to the LogExpert SDK for informations how to create own context menu plugins. There's one pluginin shipped with LogExpert called [eminus](https://github.com/LogExperts/LogExpert/wiki/'eminus'-context-menu-plugin).
 
 # Column headers context menu 
 
