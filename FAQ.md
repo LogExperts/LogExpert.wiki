@@ -2,7 +2,7 @@
 - [Logging](#logging)
 - [Event Log](#event-log)
 - [Error during load of Plugins](#error-during-load-of-plugins)
-- [Signing Error when adding a new resource file (ex. resources.de.resx)](#configuration)
+- [Signing Error when adding a new resource file (ex. resources.de.resx)](#signing-error-when-adding-a-new-resource-file-ex-resourcesderesx)
 
 # Logging
 The log files are placed under `%appdata%/LogExpert/Logs` (For Systems Win7 or newer %appdata% is `c:\Users\<username>\AppData\Roaming`).
