@@ -52,3 +52,12 @@
 </details>
 
 * ❓ [FAQ](https://github.com/LogExperts/LogExpert/wiki/FAQ)
+  <details>
+  <summary>Show topics</summary>
+
+  - 🪵 [Logging](https://github.com/LogExperts/LogExpert/wiki/FAQ#logging)  
+  - 📋 [Event Log](https://github.com/LogExperts/LogExpert/wiki/FAQ#event-log)  
+  - 🧩 [Plugin Load Error](https://github.com/LogExperts/LogExpert/wiki/FAQ#error-during-load-of-plugins)  
+  - 🔏 [Signing Error during build](https://github.com/LogExperts/LogExpert/wiki/FAQ#signing-error-when-adding-a-new-resource-file-ex-resourcesderesx)
+
+  </details>
