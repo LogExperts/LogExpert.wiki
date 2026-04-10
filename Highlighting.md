@@ -22,7 +22,7 @@ You can change the order of the entries by using the "Up" and "Down" buttons. Lo
 
 # Action triggers
 
-There are also 4 "actions" that can be triggered by keywords, this actions will be triggerd if the file changes:
+There are also 4 "actions" that can be triggered by keywords, these actions will be triggerd if the file changes:
 |Actions|Description|
 |---|---|
 |Don't lit dirty LED|Lines containing the keyword will not lit the LED that indicates a "dirty" log file state. Useful for "unimportant" periodical log messages (connection pools, timing messages etc.)|
