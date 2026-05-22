@@ -9,8 +9,7 @@ Have a look at this screenshot. On the right you can see some markers (small ine
 There are 2 different display modes which you can select in the settings. Choose the one you like best.
 
 ## Activating the Time spread display
-
-![settings2_marker](https://github.com/user-attachments/assets/15ecf824-9833-4e21-a4d3-89bd47ee73bd)
+<img width="958" height="595" alt="image" src="https://github.com/user-attachments/assets/f9b7b319-f2ce-49f1-a30a-85805bb7c671" />
 
 You have to activate the Time spread display in the settings. If activated, the display appears on the right side of the scrollbar. You can change the contrast of the display by right-clicking on the display and dragging the mouse up and down.
 
