@@ -23,6 +23,7 @@ Configures if Sync filter is enabled by default. See [Filter](https://github.com
 ### Show column finder
 
 Displays a small drop down where shown columns can be selected. Selecting one of the columns focuses the GUI to that column.
+
 <img width="394" height="92" alt="image" src="https://github.com/user-attachments/assets/92504efe-098e-4a62-a730-dab80003cca7" />
 
 ### Dark Mode (Experimental)
