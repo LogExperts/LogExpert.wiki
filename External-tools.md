@@ -4,7 +4,7 @@ You can configure 3 external tools which can be launched from LogExpert. LogExpe
 
 Choose "Settings..." from the options menu and click on the "External Tools" tab in the setting dialog. Or choose "Configure..." from the tools menu.
 
-![external_tools](https://github.com/user-attachments/assets/6a9fdaa3-056f-4ce3-97ae-a34e3f1e0e80)
+<img width="958" height="595" alt="image" src="https://github.com/user-attachments/assets/120e79e3-0952-46c9-a451-633a70f17edd" />
 
 Here you can configure as many tools as you like. All the tools will appear in the Tools menu. Checked entries will also be available in the tool bar.
 
@@ -51,7 +51,7 @@ You can choose any icon that you like. The icon doesn't need to be in the execut
 
 You can use the button on the right of the argument input field to show a helper dialog. In this dialog you see a summary of all the variables described above. Edit the argument line and click on the "Test" button to see the result. You see the result as it would be given as the argument line to the lauched tool.
 
-![tool_args_help](https://github.com/user-attachments/assets/83dacecb-3e9c-4d2f-a2fe-573e74666aa4)
+<img width="518" height="493" alt="image" src="https://github.com/user-attachments/assets/7c8eff5d-999a-4cc6-832f-96d22abcbd6e" />
 
 _**Regex-Example:**_
 
