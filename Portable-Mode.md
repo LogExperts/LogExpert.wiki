@@ -1,7 +1,8 @@
 To start Logexpert from any USB-Drive or external hard-drive, Logexpert can be configured to be portable.
 
 To activate this mode open "Options => Settings => Peristence" and mark the checkbox "Activate Portable Mode"
-![image](https://user-images.githubusercontent.com/8225398/179358971-c97b0590-aba4-49fc-a446-fc0dd83b8ecc.png)
+
+<img width="958" height="595" alt="image" src="https://github.com/user-attachments/assets/57d5ddfe-7251-4643-9b80-49b102d40f50" />
 
 Certain behaviors change in this mode:
 * every configuration is saved in a subfolder "portable" in the application startup folder
