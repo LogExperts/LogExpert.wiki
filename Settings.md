@@ -109,17 +109,46 @@ The settings for the external tools are described in the [External tools](https:
 
 ## Columnizers
 
-<img width="958" height="595" alt="image" src="https://github.com/user-attachments/assets/9a475211-1b1f-4ceb-a8cc-d1309c8e4e00" />
+<img width="958" height="595" alt="image" src="https://github.com/user-attachments/assets/1b4fc9fd-c54d-4cea-8c54-cea1948a3819" />
 
-You can set default [columnizers](https://github.com/LogExperts/LogExpert/wiki/Columnizers) for file names matching a file name mask. 
+You can set default [columnizers](https://github.com/LogExperts/LogExpert/wiki/Columnizers) for file names matching a file name mask.
 
-For adding new entries enter a file name mask into the empty field at the last line and choose a columnizer from the list. To delete an entry select it and click on the Delete button.
+Each row in the table defines:
 
-Mask has priority before history
+| Column | Purpose |
+|---|---|
+| ⚠ (icon) | Shown when the chosen columnizer is no longer installed. Such rows are skipped at load time. |
+| **Mask** | The pattern that the file name (without path) is matched against. |
+| **Type** | `Glob` (default) — uses `*` and `?` wildcards. `Regex` — uses .NET regular expression syntax. |
+| **Columnizer** | The columnizer applied when the mask matches. |
 
-If checked, the settings in this dialog will always be used when loading files. If not checked, the settings will only be used if no entry in the columnizer history is found for the file to be loaded. The columnizer history stores the last 40 file names with its columnizer selections.
+To add a row, type a mask into the empty last row and pick a columnizer.
+To remove a row, select it and click **Delete**.
 
-If checked "Automatically pick for new files" a columnizer will be picked automatically for new files
+### Columnizer selection priority
+
+LogExpert has up to four sources of "which columnizer should this file open with?": 
+1. the per-file **persistence file** (`.lxp`), 
+2. the **columnizer history** (last 40 files), 
+3. the **mask list** on this tab,
+4. and **AutoPick** (content-based detection). 
+The radio group on this tab controls the order in which they are consulted:
+
+- **Use history then mask** *(default)* — persistence → history → mask  → AutoPick → built-in default. Each file remembers the columnizer you last chose for it; the mask list is the fallback for files you have not opened before.
+- **Use mask, then history** — persistence → mask → history → AutoPick
+  → built-in default. The mask list outranks history but a per-file
+  `.lxp` still wins.
+- **Use mask, override per-file persistence** — mask → persistence →
+  history → AutoPick → default. The mask list is treated as policy:
+  when a mask matches, its columnizer is applied even if the file has
+  an `.lxp` that remembers a different columnizer. Only the columnizer
+  field of the `.lxp` is overridden — bookmarks, filters, highlight
+  groups, and other per-file state still restore as normal.
+
+### Automatically pick for new files
+
+When checked, LogExpert will run content-based detection to choose a columnizer for files that none of the sources above produced a hit for. It does
+**not** override an explicit mask, history, or persistence hit; it fills the gap when nothing else matches.
 
 ## Highlight
 
