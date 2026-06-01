@@ -12,4 +12,4 @@ This is called when the user clicks on the "Config" button. There you can show a
 Called after the columnizer is loaded from LogExpert. Load there your saved configuration and maybe if there is no config some defaults.
 
 ## Example
-https://github.com/zarunbal/LogExpert/blob/master/src/CsvColumnizer/CsvColumnizer.cs
+https://github.com/LogExperts/LogExpert/blob/Development/src/CsvColumnizer/CsvColumnizer.cs
