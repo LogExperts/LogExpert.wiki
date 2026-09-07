@@ -2,7 +2,19 @@ You can set up a list of keywords that will mark lines in the log file in differ
 
 Choose "Highlighting and triggers" from the Options menu to see the following dialog:
 
-<img width="578" height="443" alt="image" src="https://github.com/user-attachments/assets/47ecbbe9-fe43-44d1-aa1a-a3dc2bc7556b" />
+<img width="578" height="443" alt="image" src="https://github.com/user-attachments/assets/f02422f8-38dd-4382-b880-7cf0bc8ed7d7" />
+
+## Changing the Selection Highlight
+
+It is possible to change the color of the selected line in the Highlight Settings, if "outline selected lines" is checked only a outline is displayed!
+
+*Different Color for Selection*
+
+<img width="1608" height="304" alt="grafik" src="https://github.com/user-attachments/assets/4ef0fe43-1cba-4724-ab72-8f51e2bb0c27" />
+
+*Outline*
+
+<img width="1096" height="301" alt="grafik" src="https://github.com/user-attachments/assets/7f0b43ca-008b-4224-a5c6-40bf8b39ab1a" />
 
 ## Adding an entry / Changing an entry
 
